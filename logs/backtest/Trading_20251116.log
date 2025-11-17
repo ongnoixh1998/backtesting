@@ -1,0 +1,20 @@
+Successfully connected to MetaTrader 5.
+BACKTEST_MODE is ON. Initializing 'MA_ONLY' strategy.
+Fetching new historical data for backtest...
+Historical data for XAUUSDm saved to datasets/XAUUSDm_20251001_to_20251116_M1_data.csv
+Starting simulation from 2025-10-01 UTC to 2025-11-16 UTC on 45293 M1 bars.
+[2025-10-01 00:40:00+00:00] MultiTimeframeMAStrategy: BUY Signal generated.
+Executing Initial BUY trade at 3861.35 on 2025-10-01 00:40:00 UTC
+Backtest: New trade using R:R 1. SL dist: 2.0, TP dist: 2.0
+[2025-10-01 00:42:00+00:00] MultiTimeframeMAStrategy: BUY Signal generated.
+Executing Initial BUY trade at 3864.48 on 2025-10-01 00:42:00 UTC
+Backtest: New trade using R:R 1. SL dist: 2.0, TP dist: 2.0
+[2025-10-01 01:10:00+00:00] MultiTimeframeMAStrategy: BUY Signal generated.
+Executing Initial BUY trade at 3859.36 on 2025-10-01 01:10:00 UTC
+Backtest: New trade using R:R 1. SL dist: 2.0, TP dist: 2.0
+[2025-10-01 01:12:00+00:00] MultiTimeframeMAStrategy: BUY Signal generated.
+Executing Initial BUY trade at 3861.59 on 2025-10-01 01:12:00 UTC
+Backtest: New trade using R:R 1. SL dist: 2.0, TP dist: 2.0
+[2025-10-01 02:25:00+00:00] MultiTimeframeMAStrategy: BUY Signal generated.
+Executing Initial BUY trade at 3865.27 on 2025-10-01 02:25:00 UTC
+Backtest: New trade using R:R 1. SL dist: 2.0, TP dist: 2.0
